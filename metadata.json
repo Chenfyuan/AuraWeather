@@ -1,0 +1,6 @@
+{
+  "name": "晴澜天气",
+  "description": "符合 Material Design 3 设计规范的动态天气与空气质量预报应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

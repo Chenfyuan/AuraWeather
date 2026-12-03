@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">晴澜天气</string>
+    <string name="action_manage_cities">管理城市</string>
+    <string name="action_settings">设置</string>
+    <string name="action_locate_me">定位当前位置</string>
+    <string name="action_refresh">刷新天气</string>
+    <string name="action_back">返回</string>
+    <string name="action_delete_city">移除城市</string>
+    <string name="action_clear_search">清除搜索</string>
+    <string name="search_city_placeholder">搜索全球城市（支持中文或英文）</string>
+    <string name="hourly_forecast_title">24 小时预报</string>
+    <string name="daily_forecast_title">10 日趋势预报</string>
+    <string name="air_quality_title">空气质量</string>
+    <string name="lifestyle_title">生活与出行建议</string>
+    <string name="location_banner_title">开启位置权限，获取身边实时天色</string>
+    <string name="location_banner_action">立即定位</string>
+    <string name="offline_cache_notice">网络暂不可用，正在显示本地缓存天气</string>
+    <string name="empty_search_hint">输入城市名称即可搜索全球气象站点</string>
+    <string name="no_search_results">未找到匹配的城市，请尝试更换关键词</string>
+    <string name="hot_cities_title">热门城市快选</string>
+    <string name="saved_cities_title">已关注城市</string>
+</resources>
